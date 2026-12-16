@@ -16,8 +16,8 @@ github.com/aymerick/douceur v0.2.0 h1:Mv+mAeH1Q+n9Fr+oyamOlAkUNPWPlA8PPGR0QAaYuP
 github.com/aymerick/douceur v0.2.0/go.mod h1:wlT5vV2O3h55X9m7iVYN0TBM0NH/MmbLnd30/FjWUq4=
 github.com/bcomnes/gostgrator v1.0.9 h1:YJj9++kOoplWuGoMPkD69/fTnSJVDUwqGMHP5//DxbI=
 github.com/bcomnes/gostgrator v1.0.9/go.mod h1:JQLhQ7GXbYKfIUqWqA0Oa0Pd9cH1H45Y+hI15VF49ms=
-github.com/bcomnes/goversion/v2 v2.4.1 h1:1QlmURMjeAtw3VnCr4rjWCk2LIxJG7eL5aPX0OeV428=
-github.com/bcomnes/goversion/v2 v2.4.1/go.mod h1:pDkWrZ++BgkGGrILUyA1nDxmZ126AYBHx8/mHEC/xcc=
+github.com/bcomnes/goversion/v2 v2.5.2 h1:uNnQIEA/roFAYjulK8z4MW1Y+hPlIhSBdJ/ZemPHmeg=
+github.com/bcomnes/goversion/v2 v2.5.2/go.mod h1:98N7fm1uKCCqtN0USnemGYnohxkWjWGyJWwoImic8qs=
 github.com/bep/clocks v0.5.0 h1:hhvKVGLPQWRVsBP/UB7ErrHYIO42gINVbvqxvYTPVps=
 github.com/bep/clocks v0.5.0/go.mod h1:SUq3q+OOq41y2lRQqH5fsOoxN8GbxSiT6jvoVVLCVhU=
 github.com/bep/debounce v1.2.1 h1:v67fRdBA9UQu2NhLFXrSg0Brw7CexQekrBwDMM8bzeY=
