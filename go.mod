@@ -16,7 +16,7 @@ tool (
 
 require (
 	dario.cat/mergo v1.0.2 // indirect
-	github.com/air-verse/air v1.67.5 // indirect
+	github.com/air-verse/air v1.67.7 // indirect
 	github.com/andybalholm/brotli v1.2.7 // indirect
 	github.com/bcomnes/gostgrator v1.0.9 // indirect
 	github.com/bcomnes/goversion/v2 v2.5.2 // indirect
